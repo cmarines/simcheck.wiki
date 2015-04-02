@@ -1,1 +1,1 @@
-Welcome to the simcheck wiki!
+![](C:\AndroidApps\_SimCheck\res\plane-icon.png)
